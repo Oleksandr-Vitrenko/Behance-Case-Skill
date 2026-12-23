@@ -27,8 +27,6 @@ The skill provides instructions and optional local scripts. Figma access, web br
 
 > Use Product Case Director. Study the attached desktop screens. Create a visual-first Behance case in English with an original signature device based on the primary interaction. Keep the UI intact. Deliver numbered images, a cover and a preview. No publishing.
 
-> Зроби кейс із цих екранів дитячого застосунку. Збережи персонажів і кольори, використай силуети з уроків для переходів. Покажи, як дитина вибирає історію та починає читати. Без 3D і вигаданих результатів.
-
 > Build a monochrome B2B case from the approved screens. Preserve alert colors and data. Compare a flat editorial route with a spatial one, choose the stronger concept and export the final visuals.
 
 ## Local tools
