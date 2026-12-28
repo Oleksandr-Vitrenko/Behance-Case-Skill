@@ -45,7 +45,7 @@ The skill provides instructions and optional local scripts. Figma access, web br
 
 > Use Figma Efficiency. Audit only this section. Return the affected node IDs and evidence. Reuse verified exports. Do not edit the file.
 
-> Зроби кейс з усіх екранів цієї секції. Поєднай мобільний і веб у спільну історію. Залиш невеликі заголовки, використай нові мокапи й перевір читабельність. Без публікації.
+> Create a case study using every screen in this section. Weave the mobile and web experiences into one story. Keep headings small, use fresh mockups and check readability. Do not publish the case study.
 
 
 > Use Product Case Director. Study the attached desktop screens. Create a visual-first Behance case in English with an original signature device based on the primary interaction. Keep the UI intact. Deliver numbered images, a cover and a preview. No publishing.

@@ -1,6 +1,6 @@
 ---
 name: figma-efficiency
-description: Reduce Figma MCP context and repeated work while preserving visual fidelity. Use for Figma node inspection, exports, design audits, batch edits, repeated revisions or requests to save tokens and MCP calls. Also applies to Ukrainian requests about ліміти Figma or економія токенів.
+description: Reduce Figma MCP context and repeated work while preserving visual fidelity. Use for Figma node inspection, exports, design audits, batch edits, repeated revisions or requests to save tokens and MCP calls. Use it for requests such as “stay within Figma MCP limits” or “reduce token usage without losing detail”.
 ---
 
 # Figma Efficiency

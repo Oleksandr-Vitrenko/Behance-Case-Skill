@@ -1,6 +1,6 @@
 ---
 name: product-case-director
-description: Art-direct and produce visual-first Behance projects, UI/UX portfolio case studies, launch imagery, product shots and cover redesigns from real product screens or Figma. Use for requests such as “зроби кейс”, “оформи проєкт на Behance”, “turn these screens into a case study” or “new Awwwards-style direction”. Match each app’s identity across dark enterprise, playful consumer, editorial, illustrated and other styles. Use for presentation of a product, not routine UI implementation or unrelated business reports.
+description: Art-direct and produce visual-first Behance projects, UI/UX portfolio case studies, launch imagery, product shots and cover redesigns from real product screens or Figma. Use for requests such as “create a portfolio case study”, “prepare this project for Behance”, “turn these screens into a case study” or “explore a new Awwwards-style direction”. Match each app’s identity across dark enterprise, playful consumer, editorial, illustrated and other styles. Use for presentation of a product, not routine UI implementation or unrelated business reports.
 ---
 
 # Product Case Director
