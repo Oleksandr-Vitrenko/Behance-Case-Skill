@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Case Director"
+  short_description: "Art-direct product case studies from real interfaces"
+  default_prompt: "Use $product-case-director to turn my product screens into a polished visual case study in the product’s own style."
